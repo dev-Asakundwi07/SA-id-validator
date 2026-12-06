@@ -89,7 +89,8 @@ Test cases include:
 - Working with `String` methods such as `substring()` and `charAt()`
 - Validating dates with `java.time.LocalDate`
 - Designing a class with a constructor, private methods and getters
-- Implementing the Luhn algorithm
+- How the Luhn check-digit algorithm works
+- Splitting a program into classes (validator, checker, tests)
 - Writing test cases for valid and invalid input
 
 ## Limitations
